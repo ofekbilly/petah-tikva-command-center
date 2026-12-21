@@ -1,0 +1,48 @@
+# ---------------------------------------------
+# Private / unsanitized originals (never commit)
+# ---------------------------------------------
+# Course guidelines (lecturer material, exam/appeal templates)
+*הנחיות*
+*guidelines*.pdf
+# Original report and any file whose name may contain ID numbers
+ניהול פרויקטים*.pdf
+*_[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]*
+originals/
+private/
+raw/
+
+# ---------------------------------------------
+# Local drafts & notes
+# ---------------------------------------------
+drafts/
+notes/
+*_draft*
+*.draft.*
+*.local.*
+TODO.local.md
+
+# ---------------------------------------------
+# Office / MS Project lock & temp files
+# ---------------------------------------------
+~$*
+*.tmp
+*.bak
+*.~*
+*.lnk
+
+# ---------------------------------------------
+# OS files
+# ---------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------------------------
+# IDE / editor
+# ---------------------------------------------
+.vscode/
+.idea/
+*.swp
