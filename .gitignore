@@ -46,3 +46,10 @@ $RECYCLE.BIN/
 .vscode/
 .idea/
 *.swp
+
+# ---------------------------------------------
+# Secrets (Jira API token etc.) — never commit
+# ---------------------------------------------
+.env
+.env.*
+!.env.example
